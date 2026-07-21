@@ -1,0 +1,9 @@
+{
+  "error": {
+    "code": "MODEL_OUTPUT_INVALID",
+    "message": "분석 결과를 확인할 수 없습니다.",
+    "retryable": true,
+    "request_id": "02f03b7b-2752-4fd3-b71f-f25e5876da32"
+  }
+}
+

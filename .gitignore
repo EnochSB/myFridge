@@ -8,3 +8,23 @@ wheels/
 
 # Virtual environments
 .venv
+.uv-cache/
+api/.venv/
+
+# Local configuration and test output
+.env
+!.env.example
+.env*.local
+.coverage
+.pytest_cache/
+coverage/
+
+# Expo / Node
+node_modules/
+.expo/
+web-build/
+mobile/dist-web/
+mobile/dist-android/
+
+# Generated presentation verification output
+outputs/rendered/

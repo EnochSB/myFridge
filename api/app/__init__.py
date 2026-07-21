@@ -1,0 +1,1 @@
+"""myFridge analysis API."""

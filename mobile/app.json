@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "나만의 냉장고",
+    "slug": "myfridge",
+    "version": "1.0.0",
+    "scheme": "myfridge",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.gktjd.myfridge",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "냉장고 사진을 선택해 식재료를 인식할 수 있도록 사진 접근을 허용해 주세요.",
+          "cameraPermission": "냉장고 사진을 촬영해 식재료를 인식할 수 있도록 카메라 접근을 허용해 주세요.",
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "cf386d59-6529-474a-af1e-b682d4306366"
+      }
+    },
+    "owner": "zeropizza"
+  }
+}
